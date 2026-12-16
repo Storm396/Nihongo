@@ -1,5 +1,4 @@
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
@@ -7,7 +6,7 @@
 
 body {
   margin: 0;
-  font-family: 'DM Sans', 'Noto Sans JP', sans-serif;
+  font-family: "DM Sans", "Noto Sans JP", sans-serif;
 }
 
 button {
@@ -28,7 +27,9 @@ button {
   background: var(--bg);
   color: var(--text);
   display: flex;
-  transition: background .25s, color .25s;
+  transition:
+    background 0.25s,
+    color 0.25s;
 }
 
 .app.dark {
@@ -68,7 +69,7 @@ button {
   background: var(--text);
   color: var(--surface);
   font-size: 23px;
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
 }
 
 .brand h1 {
@@ -82,7 +83,8 @@ button {
   color: var(--accent);
 }
 
-.brand small, .profile small {
+.brand small,
+.profile small {
   display: block;
   color: var(--muted);
   font-size: 9px;
@@ -90,7 +92,8 @@ button {
   margin-top: 3px;
 }
 
-.side-label, .eyebrow {
+.side-label,
+.eyebrow {
   color: var(--muted);
   font-size: 9px;
   letter-spacing: 1.8px;
@@ -214,7 +217,8 @@ button {
   background: var(--surface);
 }
 
-.breadcrumb, .date-label {
+.breadcrumb,
+.date-label {
   color: var(--muted);
   font-size: 9px;
   letter-spacing: 1.4px;
@@ -274,19 +278,20 @@ button {
   font-size: clamp(29px, 4vw, 43px);
   letter-spacing: -2px;
   margin: 19px 0 8px;
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   font-weight: 500;
   color: var(--text);
 }
 
-.welcome p, .panel-description {
+.welcome p,
+.panel-description {
   color: var(--muted);
   font-size: 13px;
   line-height: 1.7;
 }
 
 .welcome-kanji {
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   font-size: clamp(65px, 10vw, 125px);
   font-weight: 700;
   color: var(--border);
@@ -301,7 +306,9 @@ button {
   margin: 35px 0;
 }
 
-.stat-card, .panel, .learning-card {
+.stat-card,
+.panel,
+.learning-card {
   background: var(--surface);
   border: 1px solid var(--border);
 }
@@ -344,15 +351,17 @@ button {
   padding: 27px;
 }
 
-.panel-heading, .section-heading {
+.panel-heading,
+.section-heading {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
-.panel h3, .section-heading h3 {
+.panel h3,
+.section-heading h3 {
   font-size: 19px;
-  letter-spacing: -.5px;
+  letter-spacing: -0.5px;
   margin: 8px 0;
 }
 
@@ -403,7 +412,7 @@ button {
 
 .task-symbol {
   color: var(--accent);
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   font-size: 17px;
   width: 22px;
 }
@@ -438,7 +447,7 @@ button {
 
 .quote-kanji {
   color: var(--accent);
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   font-size: 64px;
   margin: 15px 0 0;
 }
@@ -490,7 +499,9 @@ button {
   padding: 20px;
   min-height: 205px;
   position: relative;
-  transition: transform .2s, border-color .2s;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
 }
 
 .learning-card:hover {
@@ -501,7 +512,7 @@ button {
 .lesson-character {
   display: block;
   color: var(--accent);
-  font-family: 'Noto Sans JP', sans-serif;
+  font-family: "Noto Sans JP", sans-serif;
   font-size: 34px;
   margin-bottom: 22px;
 }
@@ -563,10 +574,13 @@ button {
     justify-content: center;
     margin: 0 0 45px;
   }
-  .brand > div, .side-label, .nav-item:not(.active) {
+  .brand > div,
+  .side-label,
+  .nav-item:not(.active) {
     font-size: 0;
   }
-  .brand > div, .sidebar .nav-item {
+  .brand > div,
+  .sidebar .nav-item {
     display: none;
   }
   .sidebar nav {
@@ -580,7 +594,8 @@ button {
   .sidebar .nav-item .nav-icon {
     font-size: 17px;
   }
-  .sidebar-bottom, .profile {
+  .sidebar-bottom,
+  .profile {
     display: none;
   }
   .content {
@@ -589,7 +604,8 @@ button {
   .topbar {
     padding: 0 20px;
   }
-  .date-label, .welcome-kanji {
+  .date-label,
+  .welcome-kanji {
     display: none;
   }
   .stats {
@@ -684,7 +700,9 @@ button.kana-card {
   text-align: left;
   font: inherit;
   cursor: pointer;
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
 }
 
 button.kana-card:hover {
@@ -726,10 +744,56 @@ button.kana-card:hover {
   color: var(--text);
   background: var(--surface);
   font-size: 28px;
-  transition: border-color 0.2s ease, background 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
 }
 
 .kana-character:not(:empty):hover {
   border-color: var(--accent);
   background: var(--accent-soft);
+}
+
+.kana-categories {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  padding: 5px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.kana-category {
+  border: 1px solid transparent;
+  border-radius: 7px;
+  padding: 10px 18px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.kana-category:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.kana-category.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--border);
+  font-weight: 600;
+}
+
+.kana-chart.combined {
+  max-width: 420px;
+}
+
+.kana-chart.combined .kana-row {
+  grid-template-columns: repeat(3, 1fr);
 }
