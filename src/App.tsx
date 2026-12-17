@@ -4,6 +4,7 @@ import Sidebar from "./components/Sidebar";
 import Topbar from "./components/Topbar";
 import DashboardPage from "./pages/DashboardPage";
 import KanaPage from "./pages/KanaPage";
+import VocabularyPage from "./pages/VocabularyPage";
 
 function App() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
@@ -19,6 +20,8 @@ function App() {
         <div className="content">
           {active === "Kana" ? (
             <KanaPage />
+          ) : active === "Vocabulary" ? (
+            <VocabularyPage />
           ) : active === "Overview" ? (
             <DashboardPage setActive={setActive} />
           ) : (

@@ -797,3 +797,165 @@ button.kana-card:hover {
 .kana-chart.combined .kana-row {
   grid-template-columns: repeat(3, 1fr);
 }
+
+/* Vocabulary Page */
+
+.vocabulary-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.vocabulary-page .page-heading h2 {
+  color: var(--text);
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.vocabulary-page .page-heading p {
+  color: var(--muted);
+  font-size: 14px;
+}
+.vocabulary-search {
+  width: 100%;
+  max-width: 500px;
+  padding: 13px 16px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  margin: 0 auto;
+  transition: border-color 0.2s;
+}
+
+.vocabulary-search:focus {
+  border-color: var(--accent);
+}
+
+.vocabulary-search::placeholder {
+  color: var(--muted);
+}
+.vocabulary-categories {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 5px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.vocabulary-category {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  border-radius: 7px;
+  padding: 10px 18px;
+  font-size: 13px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.vocabulary-category:hover {
+  color: var(--text);
+}
+
+.vocabulary-category.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+.vocabulary-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  min-width: 650px;
+  overflow: hidden;
+}
+
+.vocabulary-table th {
+  padding: 16px 20px;
+  color: var(--muted);
+  background: var(--surface-alt);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.vocabulary-table td {
+  padding: 16px 20px;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.vocabulary-table tbody tr {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.vocabulary-table tbody tr:hover {
+  background: var(--surface-alt);
+}
+.vocabulary-table tbody tr.selected {
+  background: var(--accent-soft);
+}
+
+.vocabulary-table tbody tr.selected td {
+  color: var(--accent);
+}
+.vocabulary-table td:first-child {
+  font-size: 17px;
+  font-weight: 600;
+}
+.vocabulary-details {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.vocabulary-details h2 {
+  color: var(--text);
+  font-size: 28px;
+  margin: 0 0 16px;
+}
+
+.vocabulary-details h3 {
+  color: var(--accent);
+  font-size: 15px;
+  margin: 24px 0 10px;
+}
+
+.vocabulary-details p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 6px 0;
+}
+.vocabulary-empty {
+  padding: 32px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.vocabulary-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+}
